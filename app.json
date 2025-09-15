@@ -1,0 +1,10 @@
+{
+  "android": {
+    "package": "com.anonymous.glowcart"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "48f2ba1f-efed-46c5-9098-f240ec25f149"
+    }
+  }
+}

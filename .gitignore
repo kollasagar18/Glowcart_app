@@ -1,0 +1,28 @@
+# Expo & React Native
+node_modules/
+.expo/
+.expo-shared/
+web-build/
+dist/
+
+# React Native platform builds
+android/
+ios/
+*.iml
+.gradle/
+.idea/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Windows AppData
+AppData/
+**/AppData/
+
+# Environment files
+.env
+.env.local
+.env.*.local
